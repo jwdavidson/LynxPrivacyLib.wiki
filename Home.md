@@ -1,4 +1,4 @@
-Welcome to the LynxPrivacyLib wiki!
+#Welcome to the LynxPrivacyLib wiki!
 
 This is an OpenPGP implementation using Bouncy Castle 1.7 written in C#
 
